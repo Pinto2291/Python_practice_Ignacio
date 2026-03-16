@@ -43,4 +43,13 @@ number_array = [10, 15, 20, 35, 44, 8]
 def array_multiplicar_por_num(array, numero):
     return [element * numero for element in array]
 
-print(array_multiplicar_por_num(number_array, 5));    
+print(array_multiplicar_por_num(number_array, 5));
+
+def lista_multiplicar(numero):
+    return numero *5
+
+lista_numeros = [10, 5, 23, 55, 150, 23, 78, 9, 159, 23560]
+
+nueva_lista = list(map(lista_multiplicar, lista_numeros))
+
+print(nueva_lista)
